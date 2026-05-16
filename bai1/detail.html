@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi Tiết Bất Động Sản - Hao Store</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container" style="display: block; max-width: 1100px; margin: 40px auto; height: auto;">
+        
+        <header class="main-header" style="border-radius: 12px 12px 0 0; padding-bottom: 0;">
+            <a href="./index.html" class="text-decoration-none">
+                <div class="logo-area" style="padding: 20px 20px 5px 20px;">
+                    <i class="fa-solid fa-city logo-icon"></i>
+                    <div>
+                        <h1>HaoReal Estate</h1>
+                        <h2>BẤT ĐỘNG SẢN</h2>
+                    </div>
+                </div>
+            </a>
+        </header>
+    
+        
+
+        <nav class="inner-nav" style="margin: 0; padding: 0 25px;">
+            <ul>
+                <li><a href="./index.html">Hao Store Bất Động Sản</a></li>
+                <li><a href="./dich-vu-du-an.html">Dịch Vụ Dự Án</a></li>
+                <li><a href="./danh-muc-nha-dat.html">Danh Mục Nhà Đất</a></li>
+            </ul>
+            <ul class="inner-nav-sub">
+                <li><a href="./gioi-thieu.html">Giới Thiệu</a></li>
+                <li><a href="./lien-he.html">Liên Hệ</a></li>
+            </ul>
+        </nav>
+
+        <div class="detail-container" style="border-top: none;">
+            <div class="detail-wrapper">
+                
+                <div class="detail-image-side">
+                    <img id="detail-img" src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80" alt="Hình ảnh lớn căn hộ bất động sản">
+                </div>
+
+                <div class="detail-info-side">
+                    <div class="detail-header-tags">
+                        <span id="detail-badge" class="badge badge-luxury" style="position:static;">Dự Án Cao Cấp</span>
+                        <span class="badge badge-owner" style="position:static; margin-left: 10px;">Chính Chủ</span>
+                    </div>
+                    
+                    <h2 id="detail-title" class="detail-title">Căn Hộ Sông Sài Gòn Premium</h2>
+                    <p id="detail-location" class="detail-location"><i class="fa-solid fa-location-dot"></i> Khu Tân Cảng, Quận Bình Thạnh, TP. Hồ Chí Minh</p>
+                    
+                    <div class="detail-price-box">
+                        <span>Mức giá niêm yết chính thức:</span>
+                        <h3 class="gold-text"><span id="detail-price">3.5 Tỷ VNĐ</span> <span style="font-size: 13px; color: #8a99ad; font-weight: normal;">(Bao gồm thuế phí chuyển nhượng)</span></h3>
+                    </div>
+
+                   <div class="detail-features">
+                        <div class="feature-tag"><i class="fa-solid fa-bed"></i> <span id="detail-beds">3</span> Phòng Ngủ</div>
+                        <div class="feature-tag"><i class="fa-solid fa-bath"></i> <span id="detail-baths">2</span> Nhà Vệ Sinh</div>
+                        <div class="feature-tag"><i class="fa-solid fa-vector-square"></i> Diện tích: <span id="detail-size">95</span> m²</div>
+                    </div>
+
+                
+                   
+                    
+
+                    <h4 class="info-heading">Mô tả chi tiết không gian:</h4>
+                    <p id="detail-desc" class="detail-description">
+                        Căn hộ sở hữu vị trí đắc địa ven sông Sài Gòn với thiết kế kính tràn từ sàn đến trần giúp tối ưu hóa tầm nhìn tuyệt đẹp. Toàn bộ nội thất bàn giao thuộc phân khúc cao cấp nhập khẩu trực tiếp. Tiện ích nội khu đẳng cấp bao gồm bến du thuyền, công viên ven sông lớn, và hệ thống an ninh đa lớp 24/7. Sổ hồng chính chủ, pháp lý sang tên nhanh chóng.
+                    </p>
+
+                    <div class="detail-actions" style="margin-top: 30px; display: flex; gap: 15px;">
+                        <a href="tel:18001234" class="btn-call-now-detail" onclick="return handleCallClick(event);">
+                            <i class="fa-solid fa-phone-volume animate-shake"></i> Gọi Nhận Báo Giá Ngay
+                        </a>
+                        
+                        <a href="./index.html" class="btn-back-home-detail">
+                            <i class="fa-solid fa-arrow-left"></i> Quay lại trang chủ
+                        </a>
+                    </div>
+
+                    <div id="callModal" class="custom-modal">
+                        <div class="modal-content-premium">
+                            <span class="close-modal-btn" onclick="closeCallModal()">&times;</span>
+                            <div class="text-center p-3">
+                                <i class="fa-solid fa-headset text-warning display-4 mb-3 animate-shake"></i>
+                                <h4 class="text-white mb-2">Kết Nối Với Chuyên Viên Tư Vấn</h4>
+                                <p class="text-muted small">Vui lòng quay số Hotline trực tiếp hoặc để lại số điện thoại để nhận ngay bảng giá nội bộ kèm chiết khấu mới nhất.</p>
+                                
+                                <div class="hotline-box-premium my-3">
+                                    <span class="text-white-50 small d-block">TỔNG ĐÀI MIỄN CƯỚC 24/7</span>
+                                    <a href="tel:18001234" class="gold-text fw-bold fs-3 text-decoration-none">1800 1234</a>
+                                </div>
+
+                                <form onsubmit="alert('Đăng ký nhận báo giá thành công! Chuyên viên phòng dự án Hao Store sẽ gọi lại cho bạn ngay.'); closeCallModal(); return false;" class="mt-3">
+                                    
+                                    <div class="mb-2 text-start text-white-50" style="font-size: 11px;">
+                                        <i class="fa-solid fa-circle-info text-warning me-1"></i> 
+                                        <b>Lưu ý:</b> Hãy nhập chính xác số điện thoại di động (10 chữ số) để nhận file báo giá qua Zalo.
+                                    </div>
+
+                                    <input type="tel" class="form-control bg-dark text-white border-secondary text-center mb-3" 
+                                           required 
+                                           placeholder="Ví dụ: 0901234567" 
+                                           pattern="[0-9]{10}"
+                                           title="Vui lòng nhập đúng 10 chữ số điện thoại">
+
+                                    <button type="submit" class="btn btn-warning w-100 fw-bold py-2">Yêu Cầu Gọi Lại Ngay</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+
+            </div>
+        </div>
+
+        <footer class="main-footer" style="margin-top: 20px; border-radius: 0 0 12px 12px;">
+            <div class="text-center py-2" style="text-align: center; color: #8a99ad; font-size: 13px;">
+                <p>&copy; 2026 Hao Store Bất Động Sản. Bảo lưu mọi quyền.</p>
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        // Kho dữ liệu 11 căn hộ bất động sản (Đồng bộ ảnh thật và giá tỷ)
+        const propertyData = {
+            "1": {
+                title: "Căn Hộ Sông Sài Gòn 1",
+                badge: "Cao Cấp",
+                location: "Khu Tân Cảng, Quận Bình Thạnh, TP. Hồ Chí Minh",
+                price: "3.5 Tỷ VNĐ",
+                beds: "2", baths: "2", size: "75",
+                img: "https://images.openai.com/static-rsc-4/QYPsYvToWfN7Co7e5VXbdZnZrHpqpFVoxRTiFeRcbChs-g9zyUokUvR42yKgJlOvYQ5awor-eL-9gz8elXv5mikkzZND0MR5x1EiAjlsERXByVBJQldrt2ULCvQgttQ5TvCfq1mNUm6w962ZLJrluuncgFWjWTgv73TWWTR1mIr4IfZIPOJhwTrBwMCiNjj-?purpose=fullsize",
+                desc: "Căn hộ số 1 thuộc phân khu cao cấp với thiết kế đón ánh sáng tự nhiên tuyệt đối. Tầm nhìn panorama ôm trọn khúc quanh sông Sài Gòn thơ mộng, mang lại không gian sống đẳng cấp và vượng khí cho gia chủ."
+            },
+            "2": {
+                title: "Căn Hộ Sông Sài Gòn 2",
+                badge: "Chính Chủ",
+                location: "Đại lộ Mai Chí Thọ, Quận 2, TP. Hồ Chí Minh",
+                price: "5.2 Tỷ VNĐ",
+                beds: "3", baths: "2", size: "90",
+                img: "https://images.openai.com/static-rsc-4/BjpgZ__UVTkHl8GHfXkcm5YbJqOBAlYCPdaIdI6JfQH99T_Y2h5qZtg9OfYIFlCfFTdnB7dq2E4RYualI3T9ZaZZ09yABQquKVHBTYtJ4DtPoMlo2mbw90VTNdGvnBJxFeQqFCftL8sul7GlxAPApzsjOAgXmVI7lQkXWgoZdtg-IrE6loFDxRYHylaOz2Df?purpose=fullsize",
+                desc: "Căn hộ số 2 mang phong cách kiến trúc hiện đại, không gian bếp mở sang trọng kết nối phòng khách rộng rãi. Ban công cực lớn hướng thẳng ra sông, lộng gió quanh năm, thích hợp cho các buổi trà chiều thư giãn."
+            },
+            "3": {
+                title: "Biệt Thự Vườn Xanh 3",
+                badge: "Chính Chủ",
+                location: "Khu đô thị sinh thái, Thuận An, Bình Dương",
+                price: "2.1 Tỷ VNĐ",
+                beds: "4", baths: "3", size: "150",
+                img: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80",
+                desc: "Biệt thự sân vườn số 3 sở hữu khuôn viên xanh mát với thảm cỏ tự nhiên và tiểu cảnh hòn non bộ. Không gian sống tách biệt hoàn toàn khỏi khói bụi thành phố, an ninh nghiêm ngặt, lý tưởng cho gia đình nghỉ dưỡng."
+            },
+            "4": {
+                title: "Căn Hộ Sông Sài Gòn 4",
+                badge: "Chính Chủ",
+                location: "Đường Nguyễn Hữu Cảnh, Bình Thạnh, TP. Hồ Chí Minh",
+                price: "4.5 Tỷ VNĐ",
+                beds: "2", baths: "2", size: "82",
+                img: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80",
+                desc: "Căn hộ số 4 sở hữu gói nội thất cao cấp bàn giao thô từ chủ đầu tư danh tiếng. Hệ thống kính Low-E cách âm, cách nhiệt giúp căn nhà luôn yên tĩnh và mát mẻ, nằm ngay sát ga Metro tiện di chuyển."
+            },
+            "5": {
+                title: "Biệt Thự Vườn Xanh 5",
+                badge: "Chính Chủ",
+                location: "Khu biệt thự Compound, Dĩ An, Bình Dương",
+                price: "6.2 Tỷ VNĐ",
+                beds: "5", baths: "4", size: "220",
+                img: "https://images.openai.com/static-rsc-4/_bpItD9eQ_mPOuVw2TPHW45u73GTLM8_bfg6F1L5S8QG4C7a2kp8f32Lj6xwlevnBD4xckKRzFMZ22C4FByQlCGJyzOzywdPjHFafeHPF5pSWPyFdOrPGrvkRggRTZpnsBwVArlXZ6WVTETG8eSuuyYF2NJ91ohu2zc3uytXUHH_bHhh92j3MVktg4YyEOUV?purpose=fullsize",
+                desc: "Siêu phẩm biệt thự đơn lập số 5 với hồ bơi vô cực mini ngay trong khuôn viên nhà. Thiết kế phong cách hoàng gia Châu Âu tân cổ điển với các phòng ngủ master rộng lớn và phòng xông hơi riêng."
+            },
+            "6": {
+                title: "Căn Hộ Sông Sài Gòn 6",
+                badge: "Cao Cấp",
+                location: "Bán đảo Thanh Đa, Bình Thạnh, TP. Hồ Chí Minh",
+                price: "3.8 Tỷ VNĐ",
+                beds: "2", baths: "1", size: "68",
+                img: "https://images.unsplash.com/photo-1567496898669-ee935f5f647a?auto=format&fit=crop&w=800&q=80",
+                desc: "Căn hộ tầng trung số 6 được thiết kế tối giản thông minh, tối ưu hóa công năng sử dụng. Rất phù hợp với các gia đình trẻ yêu thích cuộc sống năng động nhưng vẫn muốn có góc ban công xanh mát ngắm hoàng hôn."
+            },
+            "7": {
+                title: "Biệt Thự Vườn Xanh 7",
+                badge: "Chính Chủ",
+                location: "Khu biệt thự ven sông, Thuận An, Bình Dương",
+                price: "5.9 Tỷ VNĐ",
+                beds: "4", baths: "4", size: "180",
+                img: "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80",
+                desc: "Biệt thự số 7 nổi bật với gara ô tô rộng rãi sức chứa 2 xe lớn. Kiến trúc mở kết nối sân vườn thẳng vào phòng khách thông tầng, tạo cảm giác vô cùng bề thế và xa hoa khi bước chân vào ngôi nhà."
+            },
+            "8": {
+                title: "Biệt Thự Vườn Xanh 8",
+                badge: "Chính Chủ",
+                location: "Phường Lái Thiêu, Thuận An, Bình Dương",
+                price: "7.1 Tỷ VNĐ",
+                beds: "4", baths: "3", size: "165",
+                img: "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80",
+                desc: "Biệt thự số 8 có vị trí lô góc 2 mặt tiền cực kỳ hiếm có, giao thông thuận tiện. Sổ hồng hoàn công đầy đủ, hệ thống điện thông minh điều khiển bằng giọng nói, bàn giao ngay trong tháng."
+            },
+            "9": {
+                title: "Căn Hộ Sông Sài Gòn 7 (Sky Villa)",
+                badge: "Cao Cấp",
+                location: "Khu đô thị Thủ Thiêm, Quận 2, TP. Hồ Chí Minh",
+                price: "8.5 Tỷ VNĐ",
+                beds: "3", baths: "3", size: "140",
+                img: "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=800&q=80",
+                desc: "Tuyệt tác Sky Villa số 9 nằm tại tầng cao nhất của tháp căn hộ hạng sang. Sở hữu thang máy riêng biệt đi thẳng lên căn hộ, sân vườn trên không và bồn tắm sục jacuzzi view trọn bầu trời thành phố về đêm."
+            },
+            "10": {
+                title: "Căn Hộ Sông Sài Gòn 8",
+                badge: "Chính Chủ",
+                location: "Đường Võ Văn Kiệt, Quận 1, TP. Hồ Chí Minh",
+                price: "5.4 Tỷ VNĐ",
+                beds: "2", baths: "2", size: "80",
+                img: "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80",
+                desc: "Căn hộ số 10 tọa lạc ngay trung tâm thành phố, tiện ích bước chân ra phố là có đủ. Toàn bộ sàn nhà được lát gỗ tự nhiên cao cấp, hệ thống điều hòa âm trần Daikin hiện đại chạy êm ái."
+            },
+            "11": {
+                title: "Biệt Thự Vườn Xanh 9",
+                badge: "Chính Chủ",
+                location: "Khu đô thị Sala, Quận 2, TP. Hồ Chí Minh",
+                price: "9.8 Tỷ VNĐ",
+                beds: "5", baths: "5", size: "300",
+                img: "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=800&q=80",
+                desc: "Dinh thự sinh thái số 11 đẳng cấp bậc nhất vùng lõi đô thị. Sân vườn bao quanh cực rộng, có phòng xem phim hometheater riêng biệt, hầm rượu vang quy mô lớn dưới lòng đất, khẳng định vị thế thượng lưu."
+            }
+        };
+
+        // Hàm xử lý đọc tham số ID từ URL
+        const urlParams = new URLSearchParams(window.location.search);
+        const propertyId = urlParams.get('id');
+
+        // Gán dữ liệu tương ứng lên giao diện
+        if (propertyId && propertyData[propertyId]) {
+            const currentProperty = propertyData[propertyId];
+            
+            document.getElementById('detail-title').innerText = currentProperty.title;
+            document.getElementById('detail-badge').innerText = currentProperty.badge;
+            document.getElementById('detail-location').innerHTML = `<i class="fa-solid fa-location-dot"></i> ${currentProperty.location}`;
+            document.getElementById('detail-price').innerText = currentProperty.price;
+            document.getElementById('detail-beds').innerText = currentProperty.beds;
+            document.getElementById('detail-baths').innerText = currentProperty.baths;
+            document.getElementById('detail-size').innerText = currentProperty.size;
+            document.getElementById('detail-desc').innerText = currentProperty.desc;
+            document.getElementById('detail-img').src = currentProperty.img;
+            document.title = `${currentProperty.title} - Hao Store`;
+        }
+    </script>
+    <script>
+        function handleCallClick(event) {
+            // Kiểm tra xem người dùng đang dùng máy tính hay điện thoại
+            const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+            
+            if (!isMobile) {
+                // Nếu là máy tính: Chặn hành động gọi điện mặc định lại và bật khung Pop-up lên
+                event.preventDefault();
+                document.getElementById('callModal').style.display = 'flex';
+                return false;
+            }
+            // Nếu là điện thoại: Giữ nguyên để kích hoạt ứng dụng quay số mặc định
+            return true;
+        }
+
+        function closeCallModal() {
+            document.getElementById('callModal').style.display = 'none';
+        }
+
+        // Đóng khung thông báo khi người dùng click chuột ra ngoài vùng nền tối
+        window.onclick = function(event) {
+            const modal = document.getElementById('callModal');
+            if (event.target == modal) {
+                modal.style.display = 'none';
+            }
+        }
+    </script>
+</body>
+</html>

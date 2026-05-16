@@ -1,0 +1,716 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #030d1a;
+    color: #ffffff;
+    padding: 20px;
+}
+
+.app-container {
+    max-width: 100%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 25px;
+}
+
+.gold-text {
+    color: #dfb15b !important;
+}
+
+.fw-bold { font-weight: bold; }
+
+/* LEFT PANEL */
+.left-panel {
+    background-color: #06162d;
+    border: 1px solid #142a4a;
+    border-radius: 14px;
+    overflow: hidden;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.main-header {
+    background-color: #06162d;
+    padding-bottom: 5px;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-icon {
+    font-size: 2.2rem;
+    color: #dfb15b;
+}
+
+.logo-area h1 {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 0;
+}
+
+.logo-area h2 {
+    font-size: 0.9rem;
+    color: #dfb15b;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* THANH NAV */
+.inner-nav {
+    background-color: #0a1b33;
+    border-top: 1px solid #142a4a;
+    border-bottom: 1px solid #142a4a;
+    margin: 15px -20px;
+    padding: 0 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.inner-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    margin-bottom: 0;
+    padding-left: 0;
+}
+
+.inner-nav ul li a {
+    display: block;
+    padding: 14px 5px;
+    color: #a3b5cc;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.inner-nav ul li a:hover, 
+.inner-nav ul li a.active {
+    color: #dfb15b;
+    border-bottom: 2px solid #dfb15b;
+}
+
+.content-body {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 20px;
+    margin-top: 15px;
+}
+
+/* SIDEBAR TRÁI */
+.services-sidebar {
+    border-right: 1px solid #142a4a;
+    padding-right: 15px;
+}
+
+.section-title {
+    font-size: 13px;
+    color: #dfb15b;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.services-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.service-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.service-item i {
+    font-size: 1.8rem;
+    color: #dfb15b;
+    margin-bottom: 8px;
+}
+
+.service-item span {
+    font-size: 12px;
+    color: #a3b5cc;
+}
+
+.social-icons {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.social-icons a {
+    width: 30px;
+    height: 30px;
+    background-color: #142a4a;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #dfb15b;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.brand-subtext {
+    font-size: 12px;
+    color: #a3b5cc;
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* LƯỚI CARD CĂN HỘ */
+.listings-container {
+    padding-left: 5px;
+}
+
+.main-title {
+    font-size: 16px;
+    color: #ffffff;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.listings-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+/* THẺ SẢN PHẨM CỐ ĐỊNH KHÔNG BỊ CO GIÃN ĐỘ CAO */
+.property-card {
+    background-color: #041024;
+    border: 1px solid #142a4a;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    height: fit-content;
+}
+
+.card-img-box {
+    position: relative;
+    height: 120px;
+    width: 100%;
+}
+
+.card-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.badge {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    font-size: 10px;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.badge-luxury { background-color: #dfb15b; color: #06162d; }
+.badge-owner { background-color: #c28823; color: #ffffff; }
+
+.card-info {
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-info a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.card-info h4 {
+    font-size: 13px;
+    margin-bottom: 6px;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.card-info h4:hover { color: #dfb15b; }
+
+.card-info .sub-type {
+    font-size: 11px;
+    color: #8a99ad;
+    margin-bottom: 12px;
+}
+
+.card-info .price-label {
+    font-size: 12px;
+    color: #ffffff;
+    margin-bottom: 12px;
+}
+
+.btn-view {
+    display: block;
+    text-align: center;
+    background-color: #142a4a;
+    color: #dfb15b;
+    text-decoration: none;
+    font-size: 12px;
+    padding: 8px 0;
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+.btn-view:hover {
+    background-color: #dfb15b;
+    color: #06162d;
+}
+
+/* RIGHT PANEL */
+.right-panel {
+    background-color: #06162d;
+    border: 1px solid #142a4a;
+    border-radius: 14px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.listings-grid-right {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+/* FOOTER ĐÁY VẾ PHẢI */
+.main-footer {
+    border-top: 1px solid #142a4a;
+    background-color: #041024;
+    margin-left: -20px;
+    margin-right: -20px;
+    margin-bottom: -20px;
+    padding: 20px;
+    margin-top: auto;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.footer-column h5 {
+    font-size: 12px;
+    color: #dfb15b;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.footer-column p {
+    font-size: 12px;
+    color: #ffffff;
+    margin-bottom: 5px;
+}
+
+.footer-column .sub-desc {
+    color: #8a99ad;
+    font-size: 11px;
+    line-height: 1.4;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #142a4a;
+    margin-top: 15px;
+    padding-top: 12px;
+    font-size: 11px;
+    color: #8a99ad;
+}
+
+/* RESPONSIVE TRÊN THIẾT BỊ DI ĐỘNG */
+@media (max-width: 1200px) {
+    .listings-grid, .listings-grid-right { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 992px) {
+    .app-container, .content-body { grid-template-columns: 1fr; }
+    .services-sidebar { border-right: none; border-bottom: 1px solid #142a4a; padding-bottom: 15px; }
+}
+@media (max-width: 576px) {
+    .listings-grid, .listings-grid-right, .footer-grid { grid-template-columns: 1fr; }
+}
+/* ĐỊNH DẠNG NÚT BẤM TRANG CHI TIẾT SANG TRỌNG */
+.btn-call-now-detail {
+    background: linear-gradient(135deg, #dfb15b, #c28823);
+    color: #030d1a !important;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 12px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 4px 15px rgba(223, 177, 91, 0.2);
+    transition: all 0.3s ease;
+}
+
+.btn-call-now-detail:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(223, 177, 91, 0.4);
+    background: linear-gradient(135deg, #ffffff, #dfb15b);
+}
+
+.btn-back-home-detail {
+    background-color: #142a4a;
+    color: #dfb15b !important;
+    font-weight: 500;
+    font-size: 14px;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid #142a4a;
+    transition: all 0.3s ease;
+}
+
+.btn-back-home-detail:hover {
+    background-color: transparent;
+    border-color: #dfb15b;
+}
+
+/* Hiệu ứng rung nhẹ cho biểu tượng điện thoại thêm sinh động */
+@keyframes shake {
+    0%, 100% { transform: rotate(0deg); }
+    20%, 60% { transform: rotate(-15deg); }
+    40%, 80% { transform: rotate(15deg); }
+}
+.animate-shake {
+    animation: shake 2s infinite ease-in-out;
+}
+/* NÚT QUAY LẠI CỦA TRANG DANH MỤC NHÀ ĐẤT */
+.btn-back-home-custom {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #142a4a;         /* Màu xanh navy thẫm đồng bộ với khung sườn */
+    color: #dfb15b !important;         /* Màu chữ vàng gold sang trọng */
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    padding: 14px 35px;                /* Căn chỉnh độ dày vừa vặn, cân đối */
+    border-radius: 8px;                /* Bo góc mềm mại */
+    border: 1px solid #142a4a;
+    text-decoration: none !important;  /* Bỏ gạch chân đáng ghét */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Hiệu ứng sang chảnh khi di chuột vào nút */
+.btn-back-home-custom:hover {
+    background-color: #dfb15b;         /* Nền đổi sang màu vàng gold rực rỡ */
+    color: #06162d !important;         /* Chữ tự đổi sang màu tối để nổi bật */
+    transform: translateY(-3px);       /* Nút nhấc nhẹ lên tạo hiệu ứng 3D */
+    box-shadow: 0 6px 20px rgba(223, 177, 91, 0.3); /* Phát sáng viền vàng nhẹ */
+}
+
+/* Hiệu ứng khi click chuột vào */
+.btn-back-home-custom:active {
+    transform: translateY(-1px);
+}
+/* ĐỊNH DẠNG KHUNG THÔNG BÁO POP-UP PREMIUM */
+.custom-modal {
+    display: none; 
+    position: fixed; 
+    z-index: 9999; 
+    left: 0;
+    top: 0;
+    width: 100%; 
+    height: 100%; 
+    background-color: rgba(3, 13, 26, 0.85); /* Nền tối mờ phía sau */
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(5px); /* Làm mờ hậu cảnh tăng độ luxury */
+}
+
+.modal-content-premium {
+    background-color: #06162d;
+    border: 1px solid #142a4a;
+    padding: 30px;
+    border-radius: 16px;
+    width: 90%;
+    max-width: 450px;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    animation: fadeInModal 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.hotline-box-premium {
+    background-color: #041024;
+    border: 1px solid #142a4a;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+.close-modal-btn {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    color: #a3b5cc;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.close-modal-btn:hover {
+    color: #dfb15b;
+}
+
+/* Hiệu ứng mượt mà khi pop-up xuất hiện */
+@keyframes fadeInModal {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}
+/* ================= HỆ THỐNG CSS BONG BÓNG CHAT CAO CẤP ================= */
+.chat-widget-wrapper {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 99999;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* Nút tròn bong bóng chat chính */
+.chat-bubble-btn {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #dfb15b, #c28823);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #030d1a;
+    font-size: 24px;
+    cursor: pointer;
+    box-shadow: 0 4px 16px rgba(223, 177, 91, 0.4);
+    position: relative;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.chat-bubble-btn:hover {
+    transform: scale(1.1) rotate(-5deg);
+    box-shadow: 0 6px 24px rgba(223, 177, 91, 0.6);
+}
+
+/* Chấm xanh báo hiệu online */
+.chat-badge-online {
+    position: absolute;
+    top: 2px;
+    right: 2px;
+    width: 14px;
+    height: 14px;
+    background-color: #2ec4b6;
+    border: 2px solid #030d1a;
+    border-radius: 50%;
+}
+
+/* Khung cửa sổ chat chính */
+.chat-window-premium {
+    display: none; /* Mặc định ẩn */
+    position: absolute;
+    bottom: 75px;
+    right: 0;
+    width: 320px;
+    height: 400px;
+    background-color: #06162d;
+    border: 1px solid #142a4a;
+    border-radius: 14px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+    flex-direction: column;
+    overflow: hidden;
+    animation: slideUpChat 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Đầu khung chat */
+.chat-window-header {
+    background-color: #0a1b33;
+    border-bottom: 1px solid #142a4a;
+    padding: 12px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.chat-avatar-status {
+    position: relative;
+    width: 32px;
+    height: 32px;
+    background-color: #142a4a;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #dfb15b;
+}
+
+.chat-avatar-status .status-dot {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 8px;
+    height: 8px;
+    background-color: #2ec4b6;
+    border-radius: 50%;
+}
+
+.close-chat-btn {
+    color: #a3b5cc;
+    font-size: 24px;
+    cursor: pointer;
+    line-height: 1;
+}
+.close-chat-btn:hover { color: #dfb15b; }
+
+/* Thân chứa tin nhắn hố trợ (Cuộn tự động) */
+.chat-window-body {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background-color: #041024;
+}
+
+/* Kiểu tin nhắn của Bot hệ thống */
+.chat-msg-bot {
+    background-color: #142a4a;
+    color: #ffffff !important;         /* Đổi sang trắng tinh */
+    font-size: 13px;                    /* Tăng font chữ lên một chút cho dễ đọc */
+    padding: 10px 14px;
+    border-radius: 12px 12px 12px 0;
+    max-width: 85%;
+    align-self: flex-start;
+    line-height: 1.5;
+    font-weight: 500;                   /* Tăng độ dày chữ */
+}
+
+/* Kiểu tin nhắn của Khách hàng gửi */
+.chat-msg-user {
+    background-color: #dfb15b;
+    color: #030d1a !important;         /* Đen thẫm hẳn để nổi bật trên nền vàng */
+    font-size: 13px;
+    padding: 10px 14px;
+    border-radius: 12px 12px 0 12px;
+    max-width: 85%;
+    align-self: flex-end;
+    font-weight: 600;                   /* Chữ đậm rõ nét */
+    line-height: 1.5;
+}
+.chat-window-header small.text-success {
+    color: #39e393 !important;         /* Màu xanh lá sáng hơn */
+    font-weight: 600;
+}
+
+/* Chân khung chat chứa ô nhập dữ liệu */
+.chat-window-footer {
+    display: flex;
+    background-color: #0a1b33;
+    border-top: 1px solid #142a4a;
+    padding: 10px;
+    align-items: center;
+}
+
+.chat-window-footer input {
+    flex: 1;
+    background-color: #041024;
+    border: 1px solid #142a4a;
+    border-radius: 20px;
+    padding: 8px 15px;
+    color: #ffffff !important;         /* Chữ gõ vào phải là màu trắng */
+    font-size: 13px;
+    outline: none;
+}
+
+.chat-window-footer input:focus {
+    border-color: #dfb15b;
+}
+
+.chat-window-footer button {
+    background: none;
+    border: none;
+    color: #dfb15b;
+    padding-left: 10px;
+    cursor: pointer;
+    font-size: 14px;
+}
+.chat-window-footer button:hover { color: #ffffff; }
+
+/* Hiệu ứng bay mượt từ dưới lên khi mở chat b bubble */
+@keyframes slideUpChat {
+    from { opacity: 0; transform: translateY(20px) scale(0.95); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+}
+/* --- SỬA CHỮ PHỤ CỦA SẢN PHẨM SÁNG HƠN --- */
+.card-info .sub-type {
+    color: #cbd5e1 !important;         /* Đổi từ màu xám tối sang màu xám trắng sáng */
+    font-size: 12px;
+    margin-bottom: 12px;
+    font-weight: 500;
+}
+
+/* Chữ mức giá */
+.card-info .price-label {
+    font-size: 13px;
+    color: #f8fafc !important;         /* Trắng sáng tinh tế */
+    margin-bottom: 12px;
+}
+/* Chữ lưu ý/note trong các form pop-up */
+.text-white-50 {
+    color: #e2e8f0 !important;         /* Nâng cấp độ sáng rõ lên 90% */
+}
+/* NÚT GẶP LUẬT SƯ TƯ VẤN TRANG PHÁP LÝ */
+.btn-lawyer-custom {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;     /* Nền trong suốt để lộ viền sang chảnh */
+    color: #dfb15b !important;         /* Chữ màu vàng gold */
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    padding: 14px 35px;                /* Độ dày chiều cao rộng bằng khít nút quay lại */
+    border-radius: 8px;
+    border: 2px solid #dfb15b;         /* Viền vàng Gold nổi bật quyền lực */
+    text-decoration: none !important;
+    box-shadow: 0 4px 15px rgba(223, 177, 91, 0.1);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Hiệu ứng lật màu đầy ma mị khi di chuột vào nút Luật sư */
+.btn-lawyer-custom:hover {
+    background: linear-gradient(135deg, #dfb15b, #c28823); /* Phủ đầy màu vàng gold */
+    color: #030d1a !important;         /* Chữ tự động chuyển sang đen thẫm cực nét */
+    transform: translateY(-3px);       /* Nhấc nhẹ nút lên tạo hiệu ứng 3D */
+    box-shadow: 0 6px 20px rgba(223, 177, 91, 0.4); /* Phát sáng rực rỡ */
+}
+
+/* Đồng bộ độ rộng cho 2 nút bằng nhau trên màn hình lớn nếu cần */
+.btn-lawyer-custom, .btn-back-home-custom {
+    min-width: 220px;
+}

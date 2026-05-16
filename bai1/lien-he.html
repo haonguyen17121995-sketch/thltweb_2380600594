@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên Hệ - Hao Store Real Estate</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container" style="display: block; max-width: 950px; margin: 40px auto; height: auto;">
+        
+        <header class="main-header" style="border-radius: 12px 12px 0 0; padding-bottom: 0;">
+            <a href="./index.html" class="text-decoration-none">
+                <div class="logo-area" style="padding: 20px 20px 5px 20px;">
+                    <i class="fa-solid fa-city logo-icon"></i>
+                    <div>
+                        <h1>HaoReal Estate</h1>
+                        <h2>BẤT ĐỘNG SẢN</h2>
+                    </div>
+                </div>
+            </a>
+        </header>
+        <nav class="inner-nav" style="margin: 0; padding: 0 25px;">
+            <ul>
+                <li><a href="./index.html">Hao Store Bất Động Sản</a></li>
+                <li><a href="./dich-vu-du-an.html">Dịch Vụ Dự Án</a></li>
+                <li><a href="./danh-muc-nha-dat.html">Danh Mục Nhà Đất</a></li>
+            </ul>
+            <ul class="inner-nav-sub">
+                <li><a href="./gioi-thieu.html">Giới Thiệu</a></li>
+                <li><a href="./lien-he.html">Liên Hệ</a></li>
+            </ul>
+        </nav>
+
+        <div class="detail-container p-4">
+            <h3 class="gold-text mb-4"><i class="fa-solid fa-envelope-open-text"></i> Kết Nối Với Chúng Tôi</h3>
+            
+            <div class="row g-4">
+                <div class="col-md-5">
+                    <div class="mb-4">
+                        <h5 class="text-white mb-3" style="letter-spacing: 1px;">THÔNG TIN TRỤ SỞ</h5>
+                        
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="fa-solid fa-phone gold-text me-3 fs-5"></i>
+                            <div>
+                                <p class="m-0 text-white-50 small">Hotline 24/7</p>
+                                <a href="tel:18001234" class="gold-text fw-bold text-decoration-none">1800 1234</a>
+                            </div>
+                        </div>
+
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="fa-solid fa-envelope gold-text me-3 fs-5"></i>
+                            <div>
+                                <p class="m-0 text-white-50 small">Email tiếp nhận</p>
+                                <span class="text-white small">contact@haoreal.vn</span>
+                            </div>
+                        </div>
+
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="fa-solid fa-location-dot gold-text me-3 fs-5"></i>
+                            <div>
+                                <p class="m-0 text-white-50 small">Địa chỉ văn phòng</p>
+                                <span class="text-white small">Đại lộ Luxury, Quận 1, TP. Hồ Chí Minh</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="rounded-3 border border-secondary overflow-hidden" style="height: 200px; background: #0f1c30; position: relative;">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.4241675279316!2d106.7001405!3d10.7766512!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1m3!1s0x0%3A0x0!2zMTDCsDQ2JzM2LjAiTiAxMDbCsDQyJzAwLjUiRQ!5e0!3m2!1svi!2s!4v1680000000000!5m2!1svi!2s" 
+                            width="100%" height="100%" style="border:0; filter: invert(90%) hue-rotate(180deg);" allowfullscreen="" loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+
+                <div class="col-md-7" style="border-left: 1px solid #142a4a;">
+                    <h5 class="text-white mb-3" style="letter-spacing: 1px;">GỬI YÊU CẦU TƯ VẤN</h5>
+                    
+                    <form onsubmit="alert('Cảm ơn bạn đã gửi liên hệ! Lời nhắn của bạn đã được chuyển tới bộ phận chăm sóc khách hàng Hao Store.'); window.location.href='index.html'; return false;">
+                        <div class="mb-3">
+                            <label class="form-label text-white-50 small">Họ và tên của bạn</label>
+                            <input type="text" class="form-control bg-dark text-white border-secondary small" required placeholder="Nhập họ tên...">
+                        </div>
+                        
+                        <div class="row g-3 mb-3">
+                            <div class="col-md-6">
+                                <label class="form-label text-white-50 small">Số điện thoại</label>
+                               <input type="tel" required placeholder="Ví dụ: 0901234567" pattern="[0-9]{10}" title="Vui lòng nhập đúng 10 chữ số">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label text-white-50 small">Địa chỉ Email</label>
+                                <input type="email" class="form-control bg-dark text-white border-secondary small" required placeholder="name@example.com">
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label text-white-50 small">Nội dung bạn đang quan tâm hoặc cần hỗ trợ</label>
+                            <textarea class="form-control bg-dark text-white border-secondary small" rows="4" required placeholder="Ví dụ: Tôi cần tư vấn thông tin chi tiết và tham quan thực tế dự án Căn Hộ Sông Sài Gòn..."></textarea>
+                        </div>
+
+                        <div class="d-flex gap-3 mt-4">
+                            <button type="submit" class="btn-call-now border-0 w-50 py-2 small">Gửi Lời Nhắn</button>
+                            <a href="index.html" class="btn-back-home w-50 py-2 small text-center text-decoration-none d-flex align-items-center justify-content-center">Quay Lại Trang Chủ</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

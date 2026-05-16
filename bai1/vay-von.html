@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tính Toán Khoản Vay - Hao Store</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container" style="display: block; max-width: 700px; margin: 40px auto; height: auto;">
+        <header class="main-header" style="border-radius: 12px 12px 0 0; padding-bottom: 0;">
+            <a href="./index.html" class="text-decoration-none">
+                <div class="logo-area" style="padding: 20px 20px 5px 20px;">
+                    <i class="fa-solid fa-city logo-icon"></i>
+                    <div>
+                        <h1>HaoReal Estate</h1>
+                        <h2>BẤT ĐỘNG SẢN</h2>
+                    </div>
+                </div>
+            </a>
+        </header>
+        <nav class="inner-nav" style="margin: 0; padding: 0 25px;">
+            <ul>
+                <li><a href="./index.html">Hao Store Bất Động Sản</a></li>
+                <li><a href="./dich-vu-du-an.html">Dịch Vụ Dự Án</a></li>
+                <li><a href="./danh-muc-nha-dat.html">Danh Mục Nhà Đất</a></li>
+            </ul>
+            <ul class="inner-nav-sub">
+                <li><a href="./gioi-thieu.html">Giới Thiệu</a></li>
+                <li><a href="./lien-he.html">Liên Hệ</a></li>
+            </ul>
+        </nav>
+        <div class="detail-container p-4">
+            <h3 class="gold-text mb-4"><i class="fa-solid fa-calculator"></i> Ước Tính Lãi Suất Trả Góp Hằng Tháng</h3>
+            
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <label class="form-label text-white small">Giá trị bất động sản (VNĐ)</label>
+                    <input type="number" id="asset-value" class="form-control bg-dark text-white border-secondary" value="3000000000">
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label text-white small">Tỷ lệ vay vốn (%)</label>
+                    <input type="number" id="loan-rate" class="form-control bg-dark text-white border-secondary" value="70">
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label text-white small">Thời hạn vay (Năm)</label>
+                    <input type="number" id="loan-years" class="form-control bg-dark text-white border-secondary" value="20">
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label text-white small">Lãi suất ưu đãi (%/Năm)</label>
+                    <input type="number" id="interest-rate" class="form-control bg-dark text-white border-secondary" value="7.5" step="0.1">
+                </div>
+            </div>
+
+            <button onclick="calculateLoan()" class="btn-call-now border-0 w-100 my-4 py-3">Bắt Đầu Tính Toán</button>
+
+            <div class="detail-price-box">
+                <p class="mb-2 text-white small">Kết quả ước tính dự kiến hằng tháng:</p>
+                <h4 class="gold-text m-0">Gốc + Lãi tháng đầu: <span id="result-text">0 VNĐ</span></h4>
+            </div>
+            
+            <div class="mt-4 text-center">
+                <a href="./index.html" class="btn-back-home-custom d-inline-flex px-5">
+                    <i class="fa-solid fa-arrow-left-long me-2"></i> Quay Lại Trang Chủ
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function calculateLoan() {
+            let asset = parseFloat(document.getElementById('asset-value').value);
+            let rate = parseFloat(document.getElementById('loan-rate').value) / 100;
+            let years = parseInt(document.getElementById('loan-years').value);
+            let interest = (parseFloat(document.getElementById('interest-rate').value) / 100) / 12;
+
+            let totalLoan = asset * rate;
+            let months = years * 12;
+
+            let principalPerMonth = totalLoan / months;
+            let interestFirstMonth = totalLoan * interest;
+            let totalFirstMonth = principalPerMonth + interestFirstMonth;
+
+            document.getElementById('result-text').innerText = Math.round(totalFirstMonth).toLocaleString('vi-VN') + " VNĐ / Tháng";
+        }
+        window.onload = calculateLoan;
+    </script>
+</body>
+</html>
